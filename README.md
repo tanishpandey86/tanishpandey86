@@ -89,7 +89,7 @@ An AI-powered real-time Personal Protective Equipment compliance detection syste
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-🔗 **[Explore My GitHub Repositories](https://github.com/tanishpandey86?tab=repositories)**
+🔗 **[Explore My GitHub Repositories](https://github.com/tanishpandey86/PEE_kit_detection)**
 
 ---
 
@@ -117,7 +117,7 @@ A full-stack Retrieval-Augmented Generation application that answers questions f
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
 ![LLM](https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square)
 
-🔗 **[Explore My GitHub Repositories](https://github.com/tanishpandey86?tab=repositories)**
+🔗 **[Explore My GitHub Repositories](https://github.com/tanishpandey86/local-pdf-rag)**
 
 ---
 
