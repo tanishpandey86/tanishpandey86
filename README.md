@@ -229,7 +229,7 @@ A full-stack Retrieval-Augmented Generation application that answers questions f
 
 Interested in my technical background and projects?
 
-**[View My Resume (PDF)](https://github.com/YOUR_USERNAME/resume/blob/main/Tanish_Pandey_Resume.pdf)**
+**[View My Resume (PDF)](https://github.com/tanishpandey86/resume/blob/main/Tanish_Pandey_Resume.pdf)**
 
 </div>
 
